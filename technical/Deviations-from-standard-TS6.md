@@ -1,5 +1,3 @@
-## Elemental-ircd specific deviations from the normal TS6 protocol
-
 As a general rule of thumb and for compatibility reasons, protocol changes are
 made as infrequently and minimally as possible. However there are some things
 that have been changed in how elemental handles the server to server protocol
