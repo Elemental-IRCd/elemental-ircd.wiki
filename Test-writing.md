@@ -38,7 +38,11 @@ Client Functions
 
 Creating a client is done using the `client` proc. When a client is declared it will automatically connect to a random server in the array of servers that are available to connect to. The first argument to `client` is the name of the object that should be used in TCL to refer to it.
 
-FIXME: add client flags
+#### Flags
+
+| Flag name | Meaning |
+|:---- |:---- |
+| `-nick` | Sets client nickname to an arbitrary value (make sure this is unique across all tests) |
 
 ```tcl
 client oper
