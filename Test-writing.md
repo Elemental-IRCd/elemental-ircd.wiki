@@ -106,6 +106,15 @@ oper :
     >> MODLOAD extensions/m_omode.so
 ```
 
+### `client oper`
+
+`oper` takes the first argument as the oper name to run `/OPER` against. The two values are as follows:
+
+| Name | Purpose |
+|:---- |:------- |
+| `god` | All privileges |
+| `oper` | Limited privileges, only `oper:chghost` |
+
 ### Constants
 
 Most of the numerics are defined as constants in the [`tests/lib/numerics.tcl`](https://github.com/Elemental-IRCd/elemental-ircd/blob/master/tests/lib/numeric.tcl) file. In most cases the numeric values should Just Work.
