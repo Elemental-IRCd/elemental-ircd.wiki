@@ -116,6 +116,14 @@ oper :
 | `god` | All privileges |
 | `oper` | Limited privileges, only `oper:chghost` |
 
+```tcl
+client god
+    oper god
+
+client lowpower
+    oper oper
+```
+
 ### Constants
 
 Most of the numerics are defined as constants in the [`tests/lib/numerics.tcl`](https://github.com/Elemental-IRCd/elemental-ircd/blob/master/tests/lib/numeric.tcl) file. In most cases the numeric values should Just Work.
