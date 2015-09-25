@@ -43,6 +43,8 @@ Creating a client is done using the `client` proc. When a client is declared it 
 | Flag name | Meaning |
 |:---- |:---- |
 | `-nick` | Sets client nickname to an arbitrary value (make sure this is unique across all tests) |
+| `-user` | Sets a client username (ident) to an arbitrary value |
+| `-gecos` | Sets a client gecos (real name) to an arbitrary value |
 
 ```tcl
 client oper
