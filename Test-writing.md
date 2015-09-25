@@ -13,8 +13,8 @@ set test_channel #exampletest
 client me
 client you
 
-me  >> PRIVMSG $test_channel {Hi there [you nick]!}
-you << PRIVMSG $test_channel {Hi there [you nick]!}
+me  >> PRIVMSG $test_channel "Hi there [you nick]!"
+you << PRIVMSG $test_channel "Hi there [you nick]!"
 ```
 
 This creates a test with the description `"example test"`, a test channel (that all related clients will implicitly join) named `#exampletest`, a couple of clients and then makes sure they can send a message from `me` to `you`.
