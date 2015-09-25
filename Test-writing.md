@@ -13,7 +13,7 @@ set test_channel #exampletest
 client me
 client you
 
-me >> PRIVMSG $test_channel :Hi there [you nick]!
+me >> PRIVMSG $test_channel {Hi there [you nick]!}
 you << PRIVMSG $test_channel {Hi there [you nick]!}
 ```
 
@@ -70,7 +70,7 @@ The `>>` operator sends an arbitrary line to the IRC daemon taken in as bare wor
 ```tcl
 client me
 
-me >> PRIVMSG #foo :ha! I can say words!
+me >> PRIVMSG #foo {ha! I can say words!}
 ```
 
 ### `client <<`
@@ -79,7 +79,7 @@ The `<<` operator waits for and blocks a line matching what you specify (with sh
 
 ```tcl
 # Master sends TOPIC to $test_channel to change the state for victim
-master >> TOPIC $test_channel :This is a test topic
+master >> TOPIC $test_channel {This is a test topic}
 # Victim blocks on the topic being the exact same as the one master sent
 victim << TOPIC $test_channel {This is a test topic}
 ```
@@ -111,6 +111,6 @@ Most of the numerics are defined as constants in the [`tests/lib/numerics.tcl`](
 ```tcl
 victim :
   << TOPIC $test_channel {This is a test topic}
-  >> TOPIC $test_channel :No I think this should be the topic
+  >> TOPIC $test_channel {No I think this should be the topic}
   << ERR_CHANOPRIVSNEEDED
 ```
