@@ -47,7 +47,8 @@ Creating a client is done using the `client` proc. When a client is declared it 
 | `-gecos` | Sets a client gecos (real name) to an arbitrary value |
 
 ```tcl
-client oper
+client god -nick opermcoperface -user floam -gecos "The one and the Floamly"
+    oper god
 ```
 
 ### Getting the Nickname 
@@ -55,11 +56,11 @@ client oper
 The nickname of a client is available by the attribute `nick` applied to a client instance. An example:
 
 ```tcl
-client oper
+client god
 
-puts [oper nick]
+puts [god nick]
 
-# prints the nick of the client referred to by `oper`
+# prints the nick of the client referred to by `god`
 ```
 
 Operators on Clients
