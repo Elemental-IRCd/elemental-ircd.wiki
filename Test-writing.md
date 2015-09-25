@@ -13,7 +13,7 @@ set test_channel #exampletest
 client me
 client you
 
-me >> PRIVMSG $test_channel {Hi there [you nick]!}
+me  >> PRIVMSG $test_channel {Hi there [you nick]!}
 you << PRIVMSG $test_channel {Hi there [you nick]!}
 ```
 
