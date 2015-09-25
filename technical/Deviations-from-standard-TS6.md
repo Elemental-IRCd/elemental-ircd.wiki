@@ -1,3 +1,5 @@
+## Elemental-ircd specific deviations from the normal TS6 protocol
+
 As a general rule of thumb and for compatibility reasons, protocol changes are
 made as infrequently and minimally as possible. However there are some things
 that have been changed in how elemental handles the server to server protocol
@@ -63,4 +65,3 @@ Functionality is identical to the new `SET` and `CLEAR` verbs, but this deviates
 from the spec by being **only** a server to server command. Support for client
 to server and server to client metadata setting/getting will come in a future
 version of elemental-ircd.
-
