@@ -47,7 +47,7 @@ Creating a client is done using the `client` proc. When a client is declared it 
 | `-gecos` | Sets a client gecos (real name) to an arbitrary value |
 
 ```tcl
-client god -nick opermcoperface -user floam -gecos "The one and the Floamly"
+client god -nick opermcoperface -user floam -gecos Floamtastic
     oper god
 ```
 
