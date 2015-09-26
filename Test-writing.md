@@ -101,8 +101,7 @@ This is useful for emulating block styles in Python or the like:
 # set up m_omode.so
 oper :
     # oper up as god for module loading
-    >> OPER god testsuite
-    << RPL_YOUREOPER
+    oper god
     # load m_omode.so
     >> MODLOAD extensions/m_omode.so
 ```
