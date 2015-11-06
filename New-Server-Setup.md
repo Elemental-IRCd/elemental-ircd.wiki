@@ -78,6 +78,16 @@ $6$sTUyO72VYe8zFElq$kGufiGaxVTGF6DWS9o/Q04jfQjG977Kw3yjtx4s.DY/VfAGLWI7jPiEj/dTZ
 
 That hash is of the word `dank`.
 
+Please also consider link hiding / flattening, it will help reduce the information a bad user can gather about a network:
+
+```
+serverhide {
+	flatten_links = yes;
+	links_delay = 5 minutes;
+	hidden = yes;
+	disable_hidden = no;
+};
+```
 Set up Shalture linking blocks:
 
 ```
